@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|c:\\users\\pc-1\\downloads\\saloneventoscapdevila\\saloneventoscapdevila\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|solutionrelative:saloneventoscapdevila\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|c:\\users\\pc-1\\downloads\\saloneventoscapdevila\\saloneventoscapdevila\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|solutionrelative:saloneventoscapdevila\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|c:\\users\\pc-1\\downloads\\saloneventoscapdevila\\saloneventoscapdevila\\full.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|solutionrelative:saloneventoscapdevila\\full.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|c:\\users\\pc-1\\downloads\\saloneventoscapdevila\\saloneventoscapdevila\\catering.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|solutionrelative:saloneventoscapdevila\\catering.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|c:\\users\\pc-1\\downloads\\saloneventoscapdevila\\saloneventoscapdevila\\evento.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4B643BE4-16D3-48BB-9FBE-BDD25A73C3CB}|SalonEventosCapdevila\\SalonEventosCapdevila.vbproj|solutionrelative:saloneventoscapdevila\\evento.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Form1.vb",
+              "RelativeDocumentMoniker": "SalonEventosCapdevila\\Form1.vb",
+              "ToolTip": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Form1.vb",
+              "RelativeToolTip": "SalonEventosCapdevila\\Form1.vb",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-01T18:19:18.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Full.vb",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Full.vb",
+              "RelativeDocumentMoniker": "SalonEventosCapdevila\\Full.vb",
+              "ToolTip": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Full.vb",
+              "RelativeToolTip": "SalonEventosCapdevila\\Full.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-01T18:12:31.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Catering.vb",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Catering.vb",
+              "RelativeDocumentMoniker": "SalonEventosCapdevila\\Catering.vb",
+              "ToolTip": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Catering.vb",
+              "RelativeToolTip": "SalonEventosCapdevila\\Catering.vb",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-01T18:02:56.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Evento.vb",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Evento.vb",
+              "RelativeDocumentMoniker": "SalonEventosCapdevila\\Evento.vb",
+              "ToolTip": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Evento.vb",
+              "RelativeToolTip": "SalonEventosCapdevila\\Evento.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-01T03:27:42.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Form1.vb",
+              "RelativeDocumentMoniker": "SalonEventosCapdevila\\Form1.vb",
+              "ToolTip": "C:\\Users\\PC-1\\Downloads\\SalonEventosCapdevila\\SalonEventosCapdevila\\Form1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "SalonEventosCapdevila\\Form1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-30T00:49:45.258Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.Form1.resources
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.vbproj.GenerateResource.cache
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.AssemblyInfoInputs.cache
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.AssemblyInfo.vb
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.vbproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\bin\Debug\net8.0-windows\SalonEventosCapdevila.exe
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\bin\Debug\net8.0-windows\SalonEventosCapdevila.deps.json
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\bin\Debug\net8.0-windows\SalonEventosCapdevila.runtimeconfig.json
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\bin\Debug\net8.0-windows\SalonEventosCapdevila.dll
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\bin\Debug\net8.0-windows\SalonEventosCapdevila.pdb
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.dll
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\refint\SalonEventosCapdevila.dll
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.pdb
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\SalonEventosCapdevila.genruntimeconfig.cache
+C:\Users\Estudiante\Documents\SalonEventosCapdevila\SalonEventosCapdevila\obj\Debug\net8.0-windows\ref\SalonEventosCapdevila.dll
